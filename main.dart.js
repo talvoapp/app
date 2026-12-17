@@ -117450,7 +117450,7 @@ j=A.cb(l,j.a.b*0.035,l)
 g=m.w===1
 g=A.b([A.aG(A.b([new A.Mb(1,!0,g,"\u0627\u0644\u0633\u064a\u0631\u0641\u0631",l),A.ag(A.aZ(l,l,B.q,g?B.w:B.t,l,l,l,2,l,l,l,l,l,l),1),new A.Mb(2,g,!1,"\u0627\u0644\u062f\u062e\u0648\u0644",l)],f),B.j,B.h,B.i,0),B.qt],f)
 if(m.w===0){s=A.N("\u0643\u0648\u062f \u0627\u0644\u0641\u0631\u0639 \u0623\u0648 \u0645\u0641\u062a\u0627\u062d \u0627\u0644\u062a\u0631\u062e\u064a\u0635 \u0623\u0648 \u0631\u0627\u0628\u0637 \u0627\u0644\u0645\u0627\u0633\u062a\u0631",l,l,l,l,A.a1(12.5,B.x,1.35,!1,B.y),l,l,l)
-r=A.N("\u0645\u062b\u0627\u0644: BR-10-FC126537 \xb7 \u0623\u0648 32 \u062d\u0631\u0641 \xb7 \u0623\u0648 https://xxx.trycloudflare.com",l,l,l,l,A.a1(10.5,B.B,1.35,!1,B.a5),l,l,l)
+r=A.N("\u0645\u062b\u0627\u0644: BR-XX-XXXXXXXX \xb7 \u0623\u0648 32 \u062d\u0631\u0641 \xb7 \u0623\u0648 https://xxx.trycloudflare.com",l,l,l,l,A.a1(10.5,B.B,1.35,!1,B.a5),l,l,l)
 q=A.ix(l,B.bN,!1,l,!0,B.M,l,A.jn(),m.d,l,l,l,l,l,2,B.VY,B.W,!0,l,!0,l,!1,l,B.bH,l,l,l,l,l,l,l,l,1,l,l,!1,"\u2022",l,l,l,new A.aL5(m),l,!1,l,l,!1,l,!0,l,B.c9,l,l,l,l,l,l,l,l,l,l,l,l,!0,B.av,l,B.ch,l,B.qF,l,l)
 p=k.x
 o=p?l:m.gatA()
